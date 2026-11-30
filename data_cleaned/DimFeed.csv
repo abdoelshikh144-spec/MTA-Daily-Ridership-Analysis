@@ -1,0 +1,6 @@
+﻿feed_key,feed_code,feed_name,feed_category
+1,ELEVATOR_OUTAGES,Elevator / Escalator Outages,REALTIME
+2,LIRR,Long Island Rail Road,STATIC
+3,MNR,Metro-North Railroad,STATIC
+4,MTA_ALERTS,MTA Service Alerts,REALTIME
+5,SUBWAY,MTA Subway,STATIC
