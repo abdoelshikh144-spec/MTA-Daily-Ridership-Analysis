@@ -1,0 +1,222 @@
+station,borough,trainno,equipment,equipmenttype,serving,ADA,outagedate,estimatedreturntoservice,reason,isupcomingoutage,ismaintenanceoutage
+,,,,,,,,,,,
+,,,,,,,,,,,
+Atlantic Av-Barclays Ctr,,B/D/N/Q/R/2/3/4/5/LIRR,EL307,EL,mezzanine to B/Q platform for service in both directions,Y,01/26/2027 10:00:00 PM,01/27/2027 06:00:00 AM,Maintenance,Y,N
+Jamaica-179 St,,F,EL431,EL,179 Pl & Hillside Ave (SE corner) to mezzanine for Manhattan-bound service,Y,01/26/2027 10:00:00 PM,01/27/2027 06:00:00 AM,Maintenance,Y,N
+Atlantic Av-Barclays Ctr,,B/D/N/Q/R/2/3/4/5/LIRR,EL306,EL,Manhattan-bound 2/3 platform to mezzanine for access to rest of complex,Y,01/26/2027 10:00:00 PM,01/27/2027 06:00:00 AM,Maintenance,Y,N
+Prospect Park,,B/Q/S,EL382,EL,Lincoln Rd & Ocean Ave (NE corner) to platform for Manhattan-bound B/Q service and Franklin Shuttle,Y,01/25/2027 10:00:00 PM,01/26/2027 06:00:00 AM,Maintenance,Y,N
+72 St,,1/2/3,EL240,EL,Broadway (between 72 St & 73 St) to downtown platform,Y,01/25/2027 10:00:00 PM,01/26/2027 06:00:00 AM,Maintenance,Y,N
+Prospect Park,,B/Q/S,EL383,EL,Lincoln Rd & Ocean Ave (NE corner) to Brighton Beach and Coney Island-bound B/Q platform,Y,01/25/2027 10:00:00 PM,01/26/2027 06:00:00 AM,Maintenance,Y,N
+72 St,,1/2/3,EL239,EL,Broadway (between 72 St & 73 St) to uptown platform,Y,01/25/2027 10:00:00 PM,01/26/2027 06:00:00 AM,Maintenance,Y,N
+Jamaica-179 St,,F,EL433,EL,mezzanine to terminal platform,Y,01/22/2027 10:00:00 PM,01/23/2027 06:00:00 AM,Maintenance,Y,N
+Jamaica-179 St,,F,EL432,EL,mezzanine to Manhattan-bound platform,Y,01/22/2027 10:00:00 PM,01/23/2027 06:00:00 AM,Maintenance,Y,N
+Jackson Hts-Roosevelt Av,,E/F/M/R/7,EL421,EL,transfer mezzanine to Manhattan-bound E/F/M/R platform and mezzanine for access to Queens-bound E/F/M/R service,Y,01/22/2027 10:00:00 PM,01/23/2027 06:00:00 AM,Maintenance,Y,N
+Jackson Hts-Roosevelt Av,,E/F/M/R/7,EL422,EL,mezzanine to Forest Hills and Jamaica-bound E/F/M/R platform,Y,01/22/2027 10:00:00 PM,01/23/2027 06:00:00 AM,Maintenance,Y,N
+Crown Hts-Utica Av,,3/4,EL323,EL,mezzanine (eastern entrance near Utica Ave) to platforms for service in both directions,Y,01/21/2027 10:00:00 PM,01/22/2027 06:00:00 AM,Maintenance,Y,N
+Church Av,,2/5,EL321,EL,Nostrand Ave & Church Ave (SW corner) to Flatbush Av Brooklyn College-bound platform,Y,01/21/2027 10:00:00 PM,01/22/2027 06:00:00 AM,Maintenance,Y,N
+Crown Hts-Utica Av,,3/4,EL322,EL,Utica Ave & Eastern Pkwy to mezzanine for service in both directions,Y,01/21/2027 10:00:00 PM,01/22/2027 06:00:00 AM,Maintenance,Y,N
+W 4 St-Wash Sq,,A/C/E/B/D/F/M,EL335,EL,uptown A/C/E platform to transfer mezzanine and uptown B/D/F/M platform,Y,01/21/2027 10:00:00 PM,01/22/2027 06:00:00 AM,Maintenance,Y,N
+14 St-Union Sq,,L/N/Q/R/W/4/5/6,EL218,EL,mezzanine to L platform for service in both directions,Y,01/20/2027 10:00:00 PM,01/21/2027 06:00:00 AM,Maintenance,Y,N
+DeKalb Av,,B/Q/R,EL370,EL,Dekalb Ave & Flatbush Ave (SW corner) and mezzanine for service in both directions,Y,01/20/2027 10:00:00 PM,01/21/2027 06:00:00 AM,Maintenance,Y,N
+DeKalb Av,,B/Q/R,EL372,EL,"mezzanine to Brighton Beach, Coney Island, and Bay Ridge-bound platform",Y,01/20/2027 10:00:00 PM,01/21/2027 06:00:00 AM,Maintenance,Y,N
+DeKalb Av,,B/Q/R,EL371,EL,mezzanine to Manhattan-bound platform,Y,01/20/2027 10:00:00 PM,01/21/2027 06:00:00 AM,Maintenance,Y,N
+14 St,,F/M/L/1/2/3,EL615,EL,SW corner of 14 St & 7 Av to 1/2/3 mezzanine.,Y,01/19/2027 10:00:00 PM,01/20/2027 06:00:00 AM,Maintenance,Y,N
+6 Av,,F/M/L/1/2/3,EL613,EL,F/M downtown mezzanine to F/M downtown platform.,Y,01/19/2027 10:00:00 PM,01/20/2027 06:00:00 AM,Maintenance,Y,N
+14 St,,F/M/L/1/2/3,EL614,EL,F/M uptown mezzanine to F/M uptown platform.,Y,01/19/2027 10:00:00 PM,01/20/2027 06:00:00 AM,Maintenance,Y,N
+6 Av,,F/M/L/1/2/3,EL612,EL,Street (NW corner of 14 St and 6 Av) to F/M downtown mezzanine and L mezzanine.,Y,01/19/2027 10:00:00 PM,01/20/2027 06:00:00 AM,Maintenance,Y,N
+14 St,,A/C/E/L,EL222,EL,mezzanine to downtown A/C/E platform,Y,01/18/2027 10:00:00 PM,01/19/2027 06:00:00 AM,Maintenance,Y,N
+W 4 St-Wash Sq,,A/C/E/B/D/F/M,EL333,EL,W 3rd St & 6th Ave (NE corner) to mezzanine for A/C/E service and access to B/D/F/M service,Y,01/18/2027 10:00:00 PM,01/19/2027 06:00:00 AM,Maintenance,Y,N
+14 St-Union Sq,,L/N/Q/R/W/4/5/6,EL220,EL,mezzanine to downtown N/Q/R/W platform,Y,01/18/2027 10:00:00 PM,01/19/2027 06:00:00 AM,Maintenance,Y,N
+8 Av,,A/C/E/L,EL224,EL,mezzanine to L platform for service in both directions,Y,01/18/2027 10:00:00 PM,01/19/2027 06:00:00 AM,Maintenance,Y,N
+14 St-Union Sq,,L/N/Q/R/W/4/5/6,EL217,EL,14 St and 4th Av (NE corner) to mezzanine for L/N/Q/R/W service in both directions.,Y,01/15/2027 10:00:00 PM,01/16/2027 06:00:00 AM,Maintenance,Y,N
+Times Sq-42 St,,A/C/E/N/Q/R/W/1/2/3/7/S,EL229,EL,mezzanine to downtown N/Q/R/W platform,Y,01/15/2027 10:00:00 PM,01/16/2027 06:00:00 AM,Maintenance,Y,N
+Lexington Av/53 St,,E/F/6,EL245,EL,mezzanine to E/F platform for service in both directions,Y,01/15/2027 10:00:00 PM,01/16/2027 06:00:00 AM,Maintenance,Y,N
+14 St,,A/C/E/L,EL223,EL,mezzanine to uptown A/C/E platform,Y,01/15/2027 10:00:00 PM,01/16/2027 06:00:00 AM,Maintenance,Y,N
+Atlantic Av-Barclays Ctr,,B/D/N/Q/R/2/3/4/5/LIRR,EL305,EL,mezzanine to 4/5 platform for service in both directions,Y,01/14/2027 10:00:00 PM,01/15/2027 06:00:00 AM,Maintenance,Y,N
+Coney Island-Stillwell Av,,D/F/N/Q,EL702,EL,D platform to overpass for access to mezzanine via N platform,Y,01/14/2027 10:00:00 PM,01/15/2027 06:00:00 AM,Maintenance,Y,N
+Coney Island-Stillwell Av,,D/F/N/Q,EL701,EL,N platform to overpass for access to D platform.,Y,01/14/2027 10:00:00 PM,01/15/2027 06:00:00 AM,Maintenance,Y,N
+Atlantic Av-Barclays Ctr,,B/D/N/Q/R/2/3/4/5/LIRR,EL304,EL,Brooklyn-bound 2/3 platform to mezzanine for access to rest of complex,Y,01/14/2027 10:00:00 PM,01/15/2027 06:00:00 AM,Maintenance,Y,N
+Fordham Rd,,4,EL188,EL,mezzanine to Manhattan-bound platform,Y,01/13/2027 10:00:00 PM,01/14/2027 06:00:00 AM,Maintenance,Y,N
+Fordham Rd,,4,EL186,EL,Jerome Ave & Fordham Rd (SE corner) to mezzanine for service in both directions,Y,01/13/2027 10:00:00 PM,01/14/2027 06:00:00 AM,Maintenance,Y,N
+Fordham Rd,,4,EL187,EL,mezzanine to Woodlawn-bound platform,Y,01/13/2027 10:00:00 PM,01/14/2027 06:00:00 AM,Maintenance,Y,N
+125 St,,A/C/B/D,EL144,EL,mezzanine to uptown platform,Y,01/13/2027 10:00:00 PM,01/14/2027 06:00:00 AM,Maintenance,Y,N
+Atlantic Av-Barclays Ctr,,B/D/N/Q/R/2/3/4/5/LIRR,EL301,EL,4th Ave and Pacific St (NE corner) to mezzanine for D/N/R service in both directions and access to rest of complex via Brooklyn-bound 2/3 platform,Y,01/12/2027 10:00:00 PM,01/13/2027 06:00:00 AM,Maintenance,Y,N
+Atlantic Av-Barclays Ctr,,B/D/N/Q/R/2/3/4/5/LIRR,EL302,EL,mezzanine (4th Ave & Pacific St) to Coney Island and Bay Ridge-bound D/N/R platform,Y,01/12/2027 10:00:00 PM,01/13/2027 06:00:00 AM,Maintenance,Y,N
+Atlantic Av-Barclays Ctr,,B/D/N/Q/R/2/3/4/5/LIRR,EL303,EL,mezzanine (4th Ave & Pacific St) to Manhattan-bound D/N/R platform,Y,01/12/2027 10:00:00 PM,01/13/2027 06:00:00 AM,Maintenance,Y,N
+Canal St,,J/N/Q/R/W/6/Z,EL325,EL,Canal St & Lafayette St (NE corner) to downtown 6 platform,Y,01/12/2027 10:00:00 PM,01/13/2027 06:00:00 AM,Maintenance,Y,N
+14 St,,F/M/L/1/2/3,EL616,EL,Mezzanine to uptown 1/2/3 platform.,Y,01/11/2027 10:00:00 PM,01/12/2027 06:00:00 AM,Maintenance,Y,N
+66 St-Lincoln Center,,1,EL238,EL,West side of Broadway (between 65 St & 66 St) to downtown platform,Y,01/11/2027 10:00:00 PM,01/12/2027 06:00:00 AM,Maintenance,Y,N
+6 Av,,F/M/L/1/2/3,EL617,EL,Mezzanine to downtown and Brooklyn 1/2/3 platform.,Y,01/11/2027 10:00:00 PM,01/12/2027 06:00:00 AM,Maintenance,Y,N
+74 St-Broadway,,E/F/M/R/7,EL423,EL,mezzanine to Manhattan-bound 7 platform,Y,01/11/2027 10:00:00 PM,01/12/2027 06:00:00 AM,Maintenance,Y,N
+14 St,,A/C/E/L,EL221,EL,8th Ave & 14 St (NW corner) to mezzanine for A/C/E/L service in both directions,Y,01/08/2027 10:00:00 PM,01/09/2027 06:00:00 AM,Maintenance,Y,N
+Canal St,,J/N/Q/R/W/6/Z,EL324,EL,Canal St & Lafayette St (NW corner) to uptown 6 platform,Y,01/08/2027 10:00:00 PM,01/09/2027 06:00:00 AM,Maintenance,Y,N
+W 4 St-Wash Sq,,A/C/E/B/D/F/M,EL334,EL,downtown A/C/E platform to transfer mezzanine and downtown B/D/F/M platform,Y,01/08/2027 10:00:00 PM,01/09/2027 06:00:00 AM,Maintenance,Y,N
+14 St-Union Sq,,L/N/Q/R/W/4/5/6,EL219,EL,mezzanine to uptown N/Q/R/W platform,Y,01/08/2027 10:00:00 PM,01/09/2027 06:00:00 AM,Maintenance,Y,N
+Queens Plaza,,E/F/R,EL428,EL,Queens Plaza & Jackson Ave to mezzanine for service in both directions,Y,01/07/2027 10:00:00 PM,01/08/2027 06:00:00 AM,Maintenance,Y,N
+Queens Plaza,,E/F/R,EL430,EL,mezzanine to Forest Hills and Jamaica-bound platform,Y,01/07/2027 10:00:00 PM,01/08/2027 06:00:00 AM,Maintenance,Y,N
+74 St-Broadway,,E/F/M/R/7,EL420,EL,Roosevelt Av & 74 St (SE corner) to Flushing Mn St-bound 7 plat & E/F/M/R/7 mezzanines.,Y,01/07/2027 10:00:00 PM,01/08/2027 06:00:00 AM,Maintenance,Y,N
+Queens Plaza,,E/F/R,EL429,EL,mezzanine to Manhattan-bound platform,Y,01/07/2027 10:00:00 PM,01/08/2027 06:00:00 AM,Maintenance,Y,N
+66 St-Lincoln Center,,1,EL237,EL,East side of Broadway (between 65 St & 66 St) to uptown platform,Y,01/06/2027 10:00:00 PM,01/07/2027 06:00:00 AM,Maintenance,Y,N
+68 St-Hunter College,,6,EL286,EL,Street (NE corner of 68 St & Lexington Av) to mezzanine.,Y,01/06/2027 10:00:00 PM,01/07/2027 06:00:00 AM,Maintenance,Y,N
+68 St-Hunter College,,6,EL285,EL,Mezzanine to uptown and Bronx-bound platform.,Y,01/06/2027 10:00:00 PM,01/07/2027 06:00:00 AM,Maintenance,Y,N
+68 St-Hunter College,,6,EL284,EL,Mezzanine to downtown platform.,Y,01/06/2027 10:00:00 PM,01/07/2027 06:00:00 AM,Maintenance,Y,N
+6 Av,,F/M/L/1/2/3,EL610,EL,Lower mezzanine to L platform.,Y,01/05/2027 10:00:00 PM,01/06/2027 06:00:00 AM,Maintenance,Y,N
+Times Sq-42 St,,A/C/E/N/Q/R/W/1/2/3/7/S,EL230,EL,mezzanine to uptown N/Q/R/W platform,Y,01/05/2027 10:00:00 PM,01/06/2027 06:00:00 AM,Maintenance,Y,N
+6 Av,,F/M/L/1/2/3,EL609,EL,Lower mezzanine to L platform.,Y,01/05/2027 10:00:00 PM,01/06/2027 06:00:00 AM,Maintenance,Y,N
+14 St,,F/M/L/1/2/3,EL611,EL,Street (NE corner of 14 St and 6 Av) to F/M uptown mezzanine and L mezzanine.,Y,01/05/2027 10:00:00 PM,01/06/2027 06:00:00 AM,Maintenance,Y,N
+125 St,,A/C/B/D,EL143,EL,Mezzanine to downtown platform,Y,01/04/2027 10:00:00 PM,01/05/2027 06:00:00 AM,Maintenance,Y,N
+125 St,,A/C/B/D,EL142,EL,125 St & St Nicholas Ave (SW corner) to mezzanine for service in both directions,Y,01/04/2027 10:00:00 PM,01/05/2027 06:00:00 AM,Maintenance,Y,N
+175 St,,A,EL124,EL,Mezzanine to platform for service in both directions.,Y,01/04/2027 10:00:00 PM,01/05/2027 06:00:00 AM,Maintenance,Y,N
+175 St,,A,EL123,EL,177 St & Fort Washington Ave (NE corner) to mezzanine for service in both directions.,Y,01/04/2027 10:00:00 PM,01/05/2027 06:00:00 AM,Maintenance,Y,N
+Jamaica-179 St,,F,EL431,EL,179 Pl & Hillside Ave (SE corner) to mezzanine for Manhattan-bound service,Y,12/29/2026 10:00:00 PM,12/30/2026 06:00:00 AM,Maintenance,Y,N
+Atlantic Av-Barclays Ctr,,B/D/N/Q/R/2/3/4/5/LIRR,EL307,EL,mezzanine to B/Q platform for service in both directions,Y,12/29/2026 10:00:00 PM,12/30/2026 06:00:00 AM,Maintenance,Y,N
+Atlantic Av-Barclays Ctr,,B/D/N/Q/R/2/3/4/5/LIRR,EL306,EL,Manhattan-bound 2/3 platform to mezzanine for access to rest of complex,Y,12/29/2026 10:00:00 PM,12/30/2026 06:00:00 AM,Maintenance,Y,N
+72 St,,1/2/3,EL239,EL,Broadway (between 72 St & 73 St) to uptown platform,Y,12/28/2026 10:00:00 PM,12/29/2026 06:00:00 AM,Maintenance,Y,N
+Prospect Park,,B/Q/S,EL383,EL,Lincoln Rd & Ocean Ave (NE corner) to Brighton Beach and Coney Island-bound B/Q platform,Y,12/28/2026 10:00:00 PM,12/29/2026 06:00:00 AM,Maintenance,Y,N
+Prospect Park,,B/Q/S,EL382,EL,Lincoln Rd & Ocean Ave (NE corner) to platform for Manhattan-bound B/Q service and Franklin Shuttle,Y,12/28/2026 10:00:00 PM,12/29/2026 06:00:00 AM,Maintenance,Y,N
+72 St,,1/2/3,EL240,EL,Broadway (between 72 St & 73 St) to downtown platform,Y,12/28/2026 10:00:00 PM,12/29/2026 06:00:00 AM,Maintenance,Y,N
+Jackson Hts-Roosevelt Av,,E/F/M/R/7,EL421,EL,transfer mezzanine to Manhattan-bound E/F/M/R platform and mezzanine for access to Queens-bound E/F/M/R service,Y,12/21/2026 10:00:00 PM,12/22/2026 06:00:00 AM,Maintenance,Y,N
+Jamaica-179 St,,F,EL432,EL,mezzanine to Manhattan-bound platform,Y,12/21/2026 10:00:00 PM,12/22/2026 06:00:00 AM,Maintenance,Y,N
+Jamaica-179 St,,F,EL433,EL,mezzanine to terminal platform,Y,12/21/2026 10:00:00 PM,12/22/2026 06:00:00 AM,Maintenance,Y,N
+Jackson Hts-Roosevelt Av,,E/F/M/R/7,EL422,EL,mezzanine to Forest Hills and Jamaica-bound E/F/M/R platform,Y,12/21/2026 10:00:00 PM,12/22/2026 06:00:00 AM,Maintenance,Y,N
+Crown Hts-Utica Av,,3/4,EL323,EL,mezzanine (eastern entrance near Utica Ave) to platforms for service in both directions,Y,12/18/2026 10:00:00 PM,12/19/2026 06:00:00 AM,Maintenance,Y,N
+W 4 St-Wash Sq,,A/C/E/B/D/F/M,EL335,EL,uptown A/C/E platform to transfer mezzanine and uptown B/D/F/M platform,Y,12/18/2026 10:00:00 PM,12/19/2026 06:00:00 AM,Maintenance,Y,N
+Church Av,,2/5,EL321,EL,Nostrand Ave & Church Ave (SW corner) to Flatbush Av Brooklyn College-bound platform,Y,12/18/2026 10:00:00 PM,12/19/2026 06:00:00 AM,Maintenance,Y,N
+Crown Hts-Utica Av,,3/4,EL322,EL,Utica Ave & Eastern Pkwy to mezzanine for service in both directions,Y,12/18/2026 10:00:00 PM,12/19/2026 06:00:00 AM,Maintenance,Y,N
+14 St-Union Sq,,L/N/Q/R/W/4/5/6,EL218,EL,mezzanine to L platform for service in both directions,Y,12/17/2026 10:00:00 PM,12/18/2026 06:00:00 AM,Maintenance,Y,N
+DeKalb Av,,B/Q/R,EL371,EL,mezzanine to Manhattan-bound platform,Y,12/17/2026 10:00:00 PM,12/18/2026 06:00:00 AM,Maintenance,Y,N
+DeKalb Av,,B/Q/R,EL372,EL,"mezzanine to Brighton Beach, Coney Island, and Bay Ridge-bound platform",Y,12/17/2026 10:00:00 PM,12/18/2026 06:00:00 AM,Maintenance,Y,N
+DeKalb Av,,B/Q/R,EL370,EL,Dekalb Ave & Flatbush Ave (SW corner) and mezzanine for service in both directions,Y,12/17/2026 10:00:00 PM,12/18/2026 06:00:00 AM,Maintenance,Y,N
+175 St,,A,EL124,EL,Mezzanine to platform for service in both directions.,Y,12/16/2026 10:00:00 PM,12/17/2026 06:00:00 AM,Planned Work,Y,N
+14 St,,F/M/L/1/2/3,EL615,EL,SW corner of 14 St & 7 Av to 1/2/3 mezzanine.,Y,12/16/2026 10:00:00 PM,12/17/2026 06:00:00 AM,Maintenance,Y,N
+14 St,,F/M/L/1/2/3,EL614,EL,F/M uptown mezzanine to F/M uptown platform.,Y,12/16/2026 10:00:00 PM,12/17/2026 06:00:00 AM,Maintenance,Y,N
+6 Av,,F/M/L/1/2/3,EL612,EL,Street (NW corner of 14 St and 6 Av) to F/M downtown mezzanine and L mezzanine.,Y,12/16/2026 10:00:00 PM,12/17/2026 06:00:00 AM,Maintenance,Y,N
+125 St,,A/C/B/D,EL143,EL,Mezzanine to downtown platform,Y,12/16/2026 10:00:00 PM,12/17/2026 06:00:00 AM,Planned Work,Y,N
+Grand St,,L,EL786,EL,Street (NW corner of Bushwick Ave and Grand St) to Canarsie-Rockaway Pkwy-bound platform,Y,12/16/2026 10:00:00 PM,12/17/2026 06:00:00 AM,Inspection,Y,N
+175 St,,A,EL123,EL,177 St & Fort Washington Ave (NE corner) to mezzanine for service in both directions.,Y,12/16/2026 10:00:00 PM,12/17/2026 06:00:00 AM,Planned Work,Y,N
+125 St,,A/C/B/D,EL142,EL,125 St & St Nicholas Ave (SW corner) to mezzanine for service in both directions,Y,12/16/2026 10:00:00 PM,12/17/2026 06:00:00 AM,Planned Work,Y,N
+6 Av,,F/M/L/1/2/3,EL613,EL,F/M downtown mezzanine to F/M downtown platform.,Y,12/16/2026 10:00:00 PM,12/17/2026 06:00:00 AM,Maintenance,Y,N
+Grand St,,L,EL785,EL,Street (NE corner of Bushwick Avenue and Grand Street) to 8 Ave-bound platform,Y,12/15/2026 10:00:00 PM,12/16/2026 06:00:00 AM,Planned Work,Y,N
+14 St-Union Sq,,L/N/Q/R/W/4/5/6,EL220,EL,mezzanine to downtown N/Q/R/W platform,Y,12/15/2026 10:00:00 PM,12/16/2026 06:00:00 AM,Maintenance,Y,N
+8 Av,,A/C/E/L,EL224,EL,mezzanine to L platform for service in both directions,Y,12/15/2026 10:00:00 PM,12/16/2026 06:00:00 AM,Maintenance,Y,N
+W 4 St-Wash Sq,,A/C/E/B/D/F/M,EL333,EL,W 3rd St & 6th Ave (NE corner) to mezzanine for A/C/E service and access to B/D/F/M service,Y,12/15/2026 10:00:00 PM,12/16/2026 06:00:00 AM,Maintenance,Y,N
+14 St,,A/C/E/L,EL222,EL,mezzanine to downtown A/C/E platform,Y,12/15/2026 10:00:00 PM,12/16/2026 06:00:00 AM,Maintenance,Y,N
+Grand St,,L,EL786,EL,Street (NW corner of Bushwick Ave and Grand St) to Canarsie-Rockaway Pkwy-bound platform,Y,12/15/2026 10:00:00 PM,12/16/2026 06:00:00 AM,Planned Work,Y,N
+14 St-Union Sq,,L/N/Q/R/W/4/5/6,EL217,EL,14 St and 4th Av (NE corner) to mezzanine for L/N/Q/R/W service in both directions.,Y,12/14/2026 10:00:00 PM,12/15/2026 06:00:00 AM,Maintenance,Y,N
+Times Sq-42 St,,A/C/E/N/Q/R/W/1/2/3/7/S,EL229,EL,mezzanine to downtown N/Q/R/W platform,Y,12/14/2026 10:00:00 PM,12/15/2026 06:00:00 AM,Maintenance,Y,N
+Lexington Av/53 St,,E/F/6,EL245,EL,mezzanine to E/F platform for service in both directions,Y,12/14/2026 10:00:00 PM,12/15/2026 06:00:00 AM,Maintenance,Y,N
+14 St,,A/C/E/L,EL223,EL,mezzanine to uptown A/C/E platform,Y,12/14/2026 10:00:00 PM,12/15/2026 06:00:00 AM,Maintenance,Y,N
+7 Av,,F/G,EL782,EL,Street (NW corner of 7 Ave and 9 Street) to mezzanine,Y,12/12/2026 10:00:00 PM,12/13/2026 06:00:00 AM,Inspection,Y,N
+7 Av,,F/G,EL784,EL,Mezzanine to Church Av-bound platform,Y,12/12/2026 10:00:00 PM,12/13/2026 06:00:00 AM,Inspection,Y,N
+7 Av,,F/G,EL783,EL,Mezzanine to Manhattan and Queens-bound platform,Y,12/12/2026 10:00:00 PM,12/13/2026 06:00:00 AM,Inspection,Y,N
+Metropolitan Av,,G/L,EL780,EL,Mezzanine to Queens-bound platform.,Y,12/11/2026 10:00:00 PM,12/12/2026 06:00:00 AM,Inspection,Y,N
+7 Av,,F/G,EL782,EL,Street (NW corner of 7 Ave and 9 Street) to mezzanine,Y,12/11/2026 10:00:00 PM,12/12/2026 06:00:00 AM,Planned Work,Y,N
+7 Av,,F/G,EL784,EL,Mezzanine to Church Av-bound platform,Y,12/11/2026 10:00:00 PM,12/12/2026 06:00:00 AM,Planned Work,Y,N
+7 Av,,F/G,EL783,EL,Mezzanine to Manhattan and Queens-bound platform,Y,12/11/2026 10:00:00 PM,12/12/2026 06:00:00 AM,Planned Work,Y,N
+Coney Island-Stillwell Av,,D/F/N/Q,EL702,EL,D platform to overpass for access to mezzanine via N platform,Y,12/11/2026 10:00:00 PM,12/12/2026 06:00:00 AM,Maintenance,Y,N
+Coney Island-Stillwell Av,,D/F/N/Q,EL701,EL,N platform to overpass for access to D platform.,Y,12/11/2026 10:00:00 PM,12/12/2026 06:00:00 AM,Maintenance,Y,N
+Metropolitan Av,,G/L,EL781,EL,Mezzanine to Church Av-bound platform.,Y,12/11/2026 10:00:00 PM,12/12/2026 06:00:00 AM,Inspection,Y,N
+Metropolitan Av,,G/L,EL779,EL,SE corner of Metropolitan Avenue and Union Avenue  to the mezzanine control area.,Y,12/11/2026 10:00:00 PM,12/12/2026 06:00:00 AM,Inspection,Y,N
+Atlantic Av-Barclays Ctr,,B/D/N/Q/R/2/3/4/5/LIRR,EL305,EL,mezzanine to 4/5 platform for service in both directions,Y,12/11/2026 10:00:00 PM,12/12/2026 06:00:00 AM,Maintenance,Y,N
+Atlantic Av-Barclays Ctr,,B/D/N/Q/R/2/3/4/5/LIRR,EL304,EL,Brooklyn-bound 2/3 platform to mezzanine for access to rest of complex,Y,12/11/2026 10:00:00 PM,12/12/2026 06:00:00 AM,Maintenance,Y,N
+Lorimer St,,G/L,EL777,EL,Mezzanine to Manhattan-bound platform.,Y,12/10/2026 10:00:00 PM,12/11/2026 06:00:00 AM,Inspection,Y,N
+Lorimer St,,G/L,EL776,EL,NW corner of Lorimer St and Metropolitan Ave providing access to the mezzanine control area.,Y,12/10/2026 10:00:00 PM,12/11/2026 06:00:00 AM,Inspection,Y,N
+Metropolitan Av,,G/L,EL780,EL,Mezzanine to Queens-bound platform.,Y,12/10/2026 10:00:00 PM,12/11/2026 06:00:00 AM,Planned Work,Y,N
+Metropolitan Av,,G/L,EL779,EL,SE corner of Metropolitan Avenue and Union Avenue  to the mezzanine control area.,Y,12/10/2026 10:00:00 PM,12/11/2026 06:00:00 AM,Planned Work,Y,N
+125 St,,A/C/B/D,EL144,EL,mezzanine to uptown platform,Y,12/10/2026 10:00:00 PM,12/11/2026 06:00:00 AM,Maintenance,Y,N
+Fordham Rd,,4,EL186,EL,Jerome Ave & Fordham Rd (SE corner) to mezzanine for service in both directions,Y,12/10/2026 10:00:00 PM,12/11/2026 06:00:00 AM,Maintenance,Y,N
+Lorimer St,,G/L,EL778,EL,Mezzanine to Canarsie-bound platform.,Y,12/10/2026 10:00:00 PM,12/11/2026 06:00:00 AM,Inspection,Y,N
+Metropolitan Av,,G/L,EL781,EL,Mezzanine to Church Av-bound platform.,Y,12/10/2026 10:00:00 PM,12/11/2026 06:00:00 AM,Planned Work,Y,N
+Fordham Rd,,4,EL187,EL,mezzanine to Woodlawn-bound platform,Y,12/10/2026 10:00:00 PM,12/11/2026 06:00:00 AM,Maintenance,Y,N
+Fordham Rd,,4,EL188,EL,mezzanine to Manhattan-bound platform,Y,12/10/2026 10:00:00 PM,12/11/2026 06:00:00 AM,Maintenance,Y,N
+Borough Hall,,R/2/3/4/5,EL774,EL,Mezzanine to Manhattan-bound 4/5 platform.,Y,12/09/2026 10:00:00 PM,12/10/2026 06:00:00 AM,Inspection,Y,N
+Lorimer St,,G/L,EL778,EL,Mezzanine to Canarsie-bound platform.,Y,12/09/2026 10:00:00 PM,12/10/2026 06:00:00 AM,Planned Work,Y,N
+Lorimer St,,G/L,EL777,EL,Mezzanine to Manhattan-bound platform.,Y,12/09/2026 10:00:00 PM,12/10/2026 06:00:00 AM,Planned Work,Y,N
+Atlantic Av-Barclays Ctr,,B/D/N/Q/R/2/3/4/5/LIRR,EL303,EL,mezzanine (4th Ave & Pacific St) to Manhattan-bound D/N/R platform,Y,12/09/2026 10:00:00 PM,12/10/2026 06:00:00 AM,Maintenance,Y,N
+Atlantic Av-Barclays Ctr,,B/D/N/Q/R/2/3/4/5/LIRR,EL301,EL,4th Ave and Pacific St (NE corner) to mezzanine for D/N/R service in both directions and access to rest of complex via Brooklyn-bound 2/3 platform,Y,12/09/2026 10:00:00 PM,12/10/2026 06:00:00 AM,Maintenance,Y,N
+Borough Hall,,R/2/3/4/5,EL773,EL,Joralemon Street in front of Borough Hall to 4/5 mezzanine level.,Y,12/09/2026 10:00:00 PM,12/10/2026 06:00:00 AM,Inspection,Y,N
+Lorimer St,,G/L,EL776,EL,NW corner of Lorimer St and Metropolitan Ave providing access to the mezzanine control area.,Y,12/09/2026 10:00:00 PM,12/10/2026 06:00:00 AM,Planned Work,Y,N
+Borough Hall,,R/2/3/4/5,EL775,EL,Mezzanine to Flatbush Av-Brooklyn College-bound 5 and Utica Av-bound 4 platform.,Y,12/09/2026 10:00:00 PM,12/10/2026 06:00:00 AM,Inspection,Y,N
+Canal St,,J/N/Q/R/W/6/Z,EL325,EL,Canal St & Lafayette St (NE corner) to downtown 6 platform,Y,12/09/2026 10:00:00 PM,12/10/2026 06:00:00 AM,Maintenance,Y,N
+Atlantic Av-Barclays Ctr,,B/D/N/Q/R/2/3/4/5/LIRR,EL302,EL,mezzanine (4th Ave & Pacific St) to Coney Island and Bay Ridge-bound D/N/R platform,Y,12/09/2026 10:00:00 PM,12/10/2026 06:00:00 AM,Maintenance,Y,N
+Borough Hall,,R/2/3/4/5,EL775,EL,Mezzanine to Flatbush Av-Brooklyn College-bound 5 and Utica Av-bound 4 platform.,Y,12/08/2026 10:00:00 PM,12/09/2026 06:00:00 AM,Planned Work,Y,N
+14 St,,A/C/E/L,EL222,EL,mezzanine to downtown A/C/E platform,Y,12/08/2026 10:00:00 PM,12/09/2026 06:00:00 AM,Planned Work,Y,N
+14 St,,A/C/E/L,EL223,EL,mezzanine to uptown A/C/E platform,Y,12/08/2026 10:00:00 PM,12/09/2026 06:00:00 AM,Planned Work,Y,N
+14 St,,A/C/E/L,EL221,EL,8th Ave & 14 St (NW corner) to mezzanine for A/C/E/L service in both directions,Y,12/08/2026 10:00:00 PM,12/09/2026 06:00:00 AM,Planned Work,Y,N
+14 St,,F/M/L/1/2/3,EL616,EL,Mezzanine to uptown 1/2/3 platform.,Y,12/08/2026 10:00:00 PM,12/09/2026 06:00:00 AM,Maintenance,Y,N
+Borough Hall,,R/2/3/4/5,EL774,EL,Mezzanine to Manhattan-bound 4/5 platform.,Y,12/08/2026 10:00:00 PM,12/09/2026 06:00:00 AM,Planned Work,Y,N
+Borough Hall,,R/2/3/4/5,EL773,EL,Joralemon Street in front of Borough Hall to 4/5 mezzanine level.,Y,12/08/2026 10:00:00 PM,12/09/2026 06:00:00 AM,Planned Work,Y,N
+74 St-Broadway,,E/F/M/R/7,EL423,EL,mezzanine to Manhattan-bound 7 platform,Y,12/08/2026 10:00:00 PM,12/09/2026 06:00:00 AM,Maintenance,Y,N
+66 St-Lincoln Center,,1,EL238,EL,West side of Broadway (between 65 St & 66 St) to downtown platform,Y,12/08/2026 10:00:00 PM,12/09/2026 06:00:00 AM,Maintenance,Y,N
+6 Av,,F/M/L/1/2/3,EL617,EL,Mezzanine to downtown and Brooklyn 1/2/3 platform.,Y,12/08/2026 10:00:00 PM,12/09/2026 06:00:00 AM,Maintenance,Y,N
+Canal St,,J/N/Q/R/W/6/Z,EL324,EL,Canal St & Lafayette St (NW corner) to uptown 6 platform,Y,12/07/2026 10:00:00 PM,12/08/2026 06:00:00 AM,Maintenance,Y,N
+W 4 St-Wash Sq,,A/C/E/B/D/F/M,EL334,EL,downtown A/C/E platform to transfer mezzanine and downtown B/D/F/M platform,Y,12/07/2026 10:00:00 PM,12/08/2026 06:00:00 AM,Maintenance,Y,N
+14 St,,A/C/E/L,EL221,EL,8th Ave & 14 St (NW corner) to mezzanine for A/C/E/L service in both directions,Y,12/07/2026 10:00:00 PM,12/08/2026 06:00:00 AM,Maintenance,Y,N
+14 St-Union Sq,,L/N/Q/R/W/4/5/6,EL219,EL,mezzanine to uptown N/Q/R/W platform,Y,12/07/2026 10:00:00 PM,12/08/2026 06:00:00 AM,Maintenance,Y,N
+E 149 St,,6,EL515,EL,SW corner of Southern Blvd and E 149 St for Pelham Bay Park-bound service.,Y,12/05/2026 10:00:00 PM,12/06/2026 06:00:00 AM,Inspection,Y,N
+E 149 St,,6,EL516,EL,NE corner of Southern Blvd and E 149 St for Manhattan-bound service.,Y,12/05/2026 10:00:00 PM,12/06/2026 06:00:00 AM,Inspection,Y,N
+Westchester Sq-East Tremont Av,,6,EL512,EL,Street (NW corner of Westchester Av and Lane Av) to mezzanine.,Y,12/04/2026 10:00:00 PM,12/05/2026 06:00:00 AM,Inspection,Y,N
+Westchester Sq-East Tremont Av,,6,EL514,EL,Mezzanine to Manhattan-bound platform.,Y,12/04/2026 10:00:00 PM,12/05/2026 06:00:00 AM,Inspection,Y,N
+74 St-Broadway,,E/F/M/R/7,EL420,EL,Roosevelt Av & 74 St (SE corner) to Flushing Mn St-bound 7 plat & E/F/M/R/7 mezzanines.,Y,12/04/2026 10:00:00 PM,12/05/2026 06:00:00 AM,Maintenance,Y,N
+Queens Plaza,,E/F/R,EL429,EL,mezzanine to Manhattan-bound platform,Y,12/04/2026 10:00:00 PM,12/05/2026 06:00:00 AM,Maintenance,Y,N
+Queens Plaza,,E/F/R,EL428,EL,Queens Plaza & Jackson Ave to mezzanine for service in both directions,Y,12/04/2026 10:00:00 PM,12/05/2026 06:00:00 AM,Maintenance,Y,N
+E 149 St,,6,EL515,EL,SW corner of Southern Blvd and E 149 St for Pelham Bay Park-bound service.,Y,12/04/2026 10:00:00 PM,12/05/2026 06:00:00 AM,Planned Work,Y,N
+Westchester Sq-East Tremont Av,,6,EL513,EL,Mezzanine to Pelham Bay Park-bound platform.,Y,12/04/2026 10:00:00 PM,12/05/2026 06:00:00 AM,Inspection,Y,N
+Queens Plaza,,E/F/R,EL430,EL,mezzanine to Forest Hills and Jamaica-bound platform,Y,12/04/2026 10:00:00 PM,12/05/2026 06:00:00 AM,Maintenance,Y,N
+E 149 St,,6,EL516,EL,NE corner of Southern Blvd and E 149 St for Manhattan-bound service.,Y,12/04/2026 10:00:00 PM,12/05/2026 06:00:00 AM,Planned Work,Y,N
+Northern Blvd,,M/R,EL485,EL,Street (SE corner of 54 St and Broadway) to Forest Hills-bound platform,Y,12/03/2026 10:00:00 PM,12/04/2026 06:00:00 AM,Inspection,Y,N
+Westchester Sq-East Tremont Av,,6,EL514,EL,Mezzanine to Manhattan-bound platform.,Y,12/03/2026 10:00:00 PM,12/04/2026 06:00:00 AM,Planned Work,Y,N
+68 St-Hunter College,,6,EL286,EL,Street (NE corner of 68 St & Lexington Av) to mezzanine.,Y,12/03/2026 10:00:00 PM,12/04/2026 06:00:00 AM,Maintenance,Y,N
+Westchester Sq-East Tremont Av,,6,EL512,EL,Street (NW corner of Westchester Av and Lane Av) to mezzanine.,Y,12/03/2026 10:00:00 PM,12/04/2026 06:00:00 AM,Planned Work,Y,N
+68 St-Hunter College,,6,EL285,EL,Mezzanine to uptown and Bronx-bound platform.,Y,12/03/2026 10:00:00 PM,12/04/2026 06:00:00 AM,Maintenance,Y,N
+Northern Blvd,,M/R,EL486,EL,Street (NE corner of 56t St and Broadway) to Manhattan and Brooklyn-bound platform,Y,12/03/2026 10:00:00 PM,12/04/2026 06:00:00 AM,Inspection,Y,N
+68 St-Hunter College,,6,EL284,EL,Mezzanine to downtown platform.,Y,12/03/2026 10:00:00 PM,12/04/2026 06:00:00 AM,Maintenance,Y,N
+66 St-Lincoln Center,,1,EL237,EL,East side of Broadway (between 65 St & 66 St) to uptown platform,Y,12/03/2026 10:00:00 PM,12/04/2026 06:00:00 AM,Maintenance,Y,N
+Westchester Sq-East Tremont Av,,6,EL513,EL,Mezzanine to Pelham Bay Park-bound platform.,Y,12/03/2026 10:00:00 PM,12/04/2026 06:00:00 AM,Planned Work,Y,N
+Woodhaven Blvd,,J/Z,EL483,EL,Street (NW corner of Jamaica Ave and Woodhaven Blvd Service Rd) to Manhattan-bound platform.,Y,12/02/2026 10:00:00 PM,12/03/2026 06:00:00 AM,Inspection,Y,N
+Northern Blvd,,M/R,EL485,EL,Street (SE corner of 54 St and Broadway) to Forest Hills-bound platform,Y,12/02/2026 10:00:00 PM,12/03/2026 06:00:00 AM,Planned Work,Y,N
+Northern Blvd,,M/R,EL486,EL,Street (NE corner of 56t St and Broadway) to Manhattan and Brooklyn-bound platform,Y,12/02/2026 10:00:00 PM,12/03/2026 06:00:00 AM,Planned Work,Y,N
+Times Sq-42 St,,A/C/E/N/Q/R/W/1/2/3/7/S,EL230,EL,mezzanine to uptown N/Q/R/W platform,Y,12/02/2026 10:00:00 PM,12/03/2026 06:00:00 AM,Maintenance,Y,N
+6 Av,,F/M/L/1/2/3,EL610,EL,Lower mezzanine to L platform.,Y,12/02/2026 10:00:00 PM,12/03/2026 06:00:00 AM,Maintenance,Y,N
+6 Av,,F/M/L/1/2/3,EL609,EL,Lower mezzanine to L platform.,Y,12/02/2026 10:00:00 PM,12/03/2026 06:00:00 AM,Maintenance,Y,N
+14 St,,F/M/L/1/2/3,EL611,EL,Street (NE corner of 14 St and 6 Av) to F/M uptown mezzanine and L mezzanine.,Y,12/02/2026 10:00:00 PM,12/03/2026 06:00:00 AM,Maintenance,Y,N
+Woodhaven Blvd,,J/Z,EL484,EL,Street (SW corner of Jamaica Ave and Woodhaven Blvd Service Rd) to Jamaica-bound platform.,Y,12/02/2026 10:00:00 PM,12/03/2026 06:00:00 AM,Inspection,Y,N
+Beach 67 St,,A,EL480,EL,"Street to transfer mezzanine for Far Rockaway-bound service, mezzanine to platform for Manhattan-bound service.",Y,12/01/2026 10:00:00 PM,12/02/2026 06:00:00 AM,Inspection,Y,N
+Woodhaven Blvd,,J/Z,EL483,EL,Street (NW corner of Jamaica Ave and Woodhaven Blvd Service Rd) to Manhattan-bound platform.,Y,12/01/2026 10:00:00 PM,12/02/2026 06:00:00 AM,Planned Work,Y,N
+Woodhaven Blvd,,J/Z,EL484,EL,Street (SW corner of Jamaica Ave and Woodhaven Blvd Service Rd) to Jamaica-bound platform.,Y,12/01/2026 10:00:00 PM,12/02/2026 06:00:00 AM,Planned Work,Y,N
+175 St,,A,EL124,EL,Mezzanine to platform for service in both directions.,Y,12/01/2026 10:00:00 PM,12/02/2026 06:00:00 AM,Maintenance,Y,N
+125 St,,A/C/B/D,EL142,EL,125 St & St Nicholas Ave (SW corner) to mezzanine for service in both directions,Y,12/01/2026 10:00:00 PM,12/02/2026 06:00:00 AM,Maintenance,Y,N
+175 St,,A,EL123,EL,177 St & Fort Washington Ave (NE corner) to mezzanine for service in both directions.,Y,12/01/2026 10:00:00 PM,12/02/2026 06:00:00 AM,Maintenance,Y,N
+125 St,,A/C/B/D,EL143,EL,Mezzanine to downtown platform,Y,12/01/2026 10:00:00 PM,12/02/2026 06:00:00 AM,Maintenance,Y,N
+149 St-Hostos,,2/4/5,EL100,EL,"149 St & Grand Concourse (SW corner) to mezzanine for 2, 4, and 5 service in all directions.",Y,12/01/2026 08:39:00 AM,12/01/2026 05:00:00 PM,Under Investigation,N,N
+86 St,,4/5/6,EL273,EL,86 St & Lexington Ave (NE corner) to uptown 6 platform,Y,12/01/2026 08:30:00 AM,12/02/2026 08:00:00 AM,Under Investigation,N,N
+190 St,,A,EL115,EL,upper mezzanine (Fort Washington Av) to lower mezzanine for service in both directions and access to passageway to Bennett Ave & 190 St,N,12/01/2026 08:20:00 AM,12/01/2026 03:00:00 PM,Planned Work,N,N
+Kew Gardens-Union Tpke,,E/F,EL434,EL,Kew Gardens Rd & Union Tpke (SW corner) to mezzanine for service in both directions,Y,12/01/2026 08:15:00 AM,12/01/2026 05:00:00 PM,Planned Work,N,N
+Times Sq-42 St,,A/C/E/N/Q/R/W/1/2/3/7/S,EL230,EL,mezzanine to uptown N/Q/R/W platform,Y,12/01/2026 08:04:00 AM,12/01/2026 05:00:00 PM,Under Investigation,N,N
+34 St-Herald Sq,,B/D/F/M/N/Q/R/W,ES233,ES,N/Q/R/W mezzanine to uptown B/D/F/M platform,N,12/01/2026 07:40:00 AM,12/01/2026 04:00:00 PM,Planned Work,N,N
+Marcy Av,,M/J/Z,EL392,EL,Marcy Ave & Broadway (SW corner) to Jamaica Center bound-platform,Y,12/01/2026 06:42:00 AM,12/01/2026 03:00:00 PM,Under Investigation,N,N
+Brighton Beach,,B/Q,ES346,ES,Brighton 7 St & Brighton Beach Ave (NE corner) to mezzanine,N,12/01/2026 05:10:00 AM,12/02/2026 05:14:00 AM,Under Investigation,N,N
+Beach 67 St,,A,EL481,EL,Mezzanine to platform for Far Rockaway-bound service.,Y,12/01/2026 12:22:00 AM,12/01/2026 06:00:00 AM,Planned Work,N,N
+Mosholu Pkwy,,4,EL523,EL,Street (SE corner of Jerome Av and E Mosholu Pkwy North) to Transfer Mezzanine & Woodlawn-bound Platform,Y,11/30/2026 08:52:00 PM,12/01/2026 03:00:00 PM,Under Investigation,N,N
+96 St,,Q,ES272,ES,mezzanine to 94 St & 2nd Ave (NE corner),N,11/30/2026 08:49:00 PM,12/02/2026 05:00:00 AM,Repair,N,N
+Smith-9 Sts,,F/G,ES313,ES,intermediate mezzanine to 9th St & Smith St (NE corner),N,11/30/2026 09:17:00 AM,12/07/2026 05:00:00 PM,Warranty Repair,N,N
+Hoyt-Schermerhorn,,A/C/G,EL747X,EL,Hoyt St & Schermerhorn St (NE corner) to mezzanine for service in both directions,N,11/28/2026 09:34:00 AM,12/03/2026 11:00:00 AM,Repair,N,N
+14 St-Union Sq,,L/N/Q/R/W/4/5/6,ES258X,ES,14 St & 4th Ave (NE corner) to mezzanine for 4/5/6/L service and access to N/Q/R/W,N,11/27/2026 04:55:00 PM,12/03/2026 05:00:00 PM,Repair,N,N
+14 St-Union Sq,,L/N/Q/R/W/4/5/6,ES257X,ES,4/5/6 mezzanine to 14 St & 4th Ave (NE corner),N,11/27/2026 04:55:00 PM,12/03/2026 05:00:00 PM,Repair,N,N
+34 St-Penn Station,,A/C/E,EL226,EL,uptown C/E platform to lower mezzanine for access to Penn Station concourse and rest of complex,Y,11/25/2026 06:21:00 AM,12/01/2026 05:00:00 PM,Repair,N,N
+61 St-Woodside,,7/LIRR,EL416X,EL,mezzanine to Manhattan-bound 7 platform,Y,11/25/2026 04:26:00 AM,12/03/2026 05:00:00 AM,Repair,N,N
+Fulton St,,A/C/J/2/3/4/5/Z,ES362X,ES,uptown 4/5 platform level to Transit Center exit (Fulton St east of Broadway),N,11/24/2026 04:02:00 PM,12/03/2026 05:00:00 PM,Repair,N,N
+Lexington Av/53 St,,E/F/6,ES254X,ES,E/F platform to mezzanine for 6 service and 53 St & Lexington Av exit.,N,11/24/2026 08:38:00 AM,12/03/2026 06:00:00 PM,Repair,N,N
+49 St,,N/R/W,EL268X,EL,49 St & 7th Ave (NE corner) to uptown platform,Y,11/11/2026 09:53:00 AM,02/02/2027 05:00:00 PM,Repair,N,N
+Atlantic Av-Barclays Ctr,,B/D/N/Q/R/2/3/4/5/LIRR,ES358X,ES,"Barclays Center plaza (SE corner of Atlantic Ave & Flatbush Ave) to mezzanine for B/Q service and access to Manhattan-bound 2/3, 4/5, and rest of complex",N,11/11/2026 06:28:00 AM,12/03/2026 07:00:00 AM,Repair,N,N
+161 St-Yankee Stadium,,B/D/4,EL132,EL,B/D mezzanine to Woodlawn-bound 4 platform and mezzanine for Manhattan-bound 4 service,Y,11/02/2026 06:57:00 PM,12/01/2026 11:00:00 PM,Repair,N,N
+34 St-Herald Sq,,B/D/F/M/N/Q/R/W,ES235,ES,N/Q/R/W mezzanine to downtown B/D/F/M platform,N,10/27/2026 07:45:00 AM,12/12/2026 11:00:00 PM,Planned Work,N,N
+Fulton St,,A/C/J/2/3/4/5/Z,EL729X,EL,Transit Center concourse to downntown 4/5 platform and access to rest of complex,Y,10/18/2026 12:56:00 AM,12/03/2026 01:00:00 AM,Repair,N,N
+Fulton St,,A/C/J/2/3/4/5/Z,ES361X,ES,uptown 4/5 platform level to Transit Center exit (NE corner of John St & Broadway),N,10/07/2026 05:32:00 PM,12/03/2026 06:00:00 PM,Repair,N,N
+125 St,,1,ES102,ES,125 St & Broadway (SW corner) to mezzanine,N,09/03/2026 04:43:00 AM,12/21/2026 10:00:00 PM,Repair,N,N
+5 Av/53 St,,E/F,ES241,ES,downtown platform to mezzanine for Madison Ave & 53 St exit,N,04/20/2026 11:10:00 PM,12/31/2026 11:59:00 PM,Capital Replacement,N,N
+Lexington Av/63 St,,F/M/Q,ES404,ES,intermediate mezzanine to upper mezzanine for Lexington Ave & 63 St exit,N,04/04/2026 08:02:00 AM,12/31/2026 11:59:00 PM,Capital Replacement,N,N
+Flushing-Main St,,7,EL414,EL,East of Main St & Roosevelt Ave to Manhattan-bound platform.,Y,02/02/2026 11:28:00 PM,12/31/2026 11:59:00 PM,Capital Replacement,N,N
+Lexington Av/63 St,,F/M/Q,ES401,ES,Lexington Ave & 63 St (NW corner) to upper mezzanine,N,12/11/2024 11:00:00 PM,12/31/2026 11:59:00 PM,Capital Replacement,N,N
+42St/Port Authority-Bus Terminal,,A/C/E/N/Q/R/W/1/2/3/7/S,EL290X,EL,intermediate landing to mezzanine for A/C/E service in both directions,Y,10/28/2024 06:26:00 AM,12/31/2026 11:00:00 PM,Repair,N,N
+61 St-Woodside,,7/LIRR,ES448,ES,61 St & Roosevelt Ave (SE corner) to mezzanine,N,09/30/2024 12:05:00 PM,12/31/2026 11:59:00 PM,Capital Replacement,N,N
